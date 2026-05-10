@@ -1,0 +1,39 @@
+body {
+  background-color: #f3f6fa;
+}
+
+.cabecera {
+  background-color: #0d6efd;
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.cabecera p {
+  margin-bottom: 0;
+}
+
+.card {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: 0;
+}
+
+.card-header {
+  background-color: #e9ecef;
+}
+
+.card-header h2 {
+  font-size: 22px;
+  margin-bottom: 0;
+}
+
+.resumen span {
+  font-size: 30px;
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+.resumen p {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
